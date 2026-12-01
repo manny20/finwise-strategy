@@ -1,4 +1,4 @@
-# FinWise, A Product-Led Growth Strategy
+# FinWise, A Product-Led Growth Strategy, by Emmanuel Farrugia
 
 > _(one-line growth thesis)_
 
