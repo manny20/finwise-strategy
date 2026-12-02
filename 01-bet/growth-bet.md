@@ -42,4 +42,7 @@ _____
 
 I’m experimenting with a Collaboration loop because small business depend on other services providers, e.g. accountants, book keepers and suppliers. Each invite brings a new user and some providers serve many clients like accounts which in turn brings more users. Accounts with more than one user are harder to cancel they become sticky.
 
+<img width="2040" height="2100" alt="image" src="https://github.com/user-attachments/assets/5342f692-1d37-4715-9e88-fff0ccdfe23c" />
+
+
 _____
